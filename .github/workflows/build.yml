@@ -11,8 +11,7 @@ jobs:
           distribution: temurin
       - name: Build Tetris
         run: |
-          wget -q https://github.com/microemulator/microemulator/releases/download/2.0.4/microemulator-2.0.4.zip -O me.zip
-          unzip -q me.zip
+          wget -q https://sourceforge.net/projects/microemulator/files/microemulator/2.0.4/microemulator-2.0.4.zip/download -O me.zipwget -q https://sourceforge.net/projects/microemulator/files/microemulator/2.0.4/microemulator-2.0.4.zip/download -O me.zip
           wget -q https://github.com/Guardsquare/proguard/releases/download/v7.4.2/proguard-7.4.2.zip -O pg.zip
           unzip -q pg.zip
           mkdir -p tmpclasses classes
