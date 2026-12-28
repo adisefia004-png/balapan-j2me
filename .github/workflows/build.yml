@@ -33,4 +33,4 @@ jobs:
           name: Tetris
           path: |
             Tetris.jar
-            Tetris.jadname: Build
+            Tetris.jad
